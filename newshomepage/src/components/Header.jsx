@@ -1,5 +1,5 @@
-import logo from "./assets/images/logo.svg";
-import logoMenu from "./assets/images/icon-menu.svg";
+import logo from "../assets/images/logo.svg";
+import logoMenu from "../assets/images/icon-menu.svg";
 
 export default function Header() {
   return (

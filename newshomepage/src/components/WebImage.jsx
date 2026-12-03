@@ -1,5 +1,5 @@
-import WebImageMobile from "./assets/images/image-web-3-mobile.jpg";
-import WebImageDesktop from "./assets/images/image-web-3-desktop.jpg";
+import WebImageMobile from "../assets/images/image-web-3-mobile.jpg";
+import WebImageDesktop from "../assets/images/image-web-3-desktop.jpg";
 
 export default function WebImage() {
   return (
