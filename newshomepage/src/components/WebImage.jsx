@@ -5,11 +5,16 @@ export default function WebImage() {
   return (
     <div>
       <span>
-        <img src={WebImageMobile} alt="" />
+        <img src={WebImageMobile} alt="" className="w-auto" />
       </span>
 
       <span>
-        <img src={WebImageDesktop} alt="" />
+        <img
+          src={WebImageDesktop}
+          alt=""
+          className="hidden
+        "
+        />
       </span>
     </div>
   );
