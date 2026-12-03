@@ -3,12 +3,7 @@ import Homepage from "./Homepage";
 
 function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<div>Home</div>} />
-        <Route path="/homepage" element={<Homepage />} />
-      </Routes>
-    </BrowserRouter>
+    <Homepage />
     // <div>Hello there!</div>
   );
 }
