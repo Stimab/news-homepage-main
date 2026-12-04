@@ -6,20 +6,21 @@ import gamingGrowth from "../assets/images/image-gaming-growth.jpg";
 export default function Contents() {
   return (
     <div>
-      <div>
+      <div className="flex gap-6">
         <div>
           <span>
             <WebImage />
           </span>
-          <div className="mt-6">
+
+          <div className="mt-6 md:mt-8 md:flex md:gap-14  ">
             <span>
-              <p className="text-very-dark-blue text-[2.48rem] font-stretch-50% font-extrabold font-Inter leading-9">
+              <p className="text-very-dark-blue text-[2.48rem] md:text-[3.3rem] font-stretch-50% font-extrabold font-Inter leading-9 md:leading-12">
                 The Bright Future of Web 3.0?
               </p>
             </span>
 
             <span>
-              <p className="mt-5 text-dark-grayish-blue text-[15px]">
+              <p className="mt-5 md:mt-0 text-dark-grayish-blue text-[15px]">
                 We dive into the next evolution of the web that claims to put
                 the power of the platforms back into the hands of the people.
                 But is it really fulfilling its promise?
@@ -31,7 +32,7 @@ export default function Contents() {
           </div>
         </div>
 
-        <div className="bg-very-dark-blue py-4 px-4 mt-13">
+        <div className="bg-very-dark-blue py-4 px-4 mt-13 md:mt-0 md:w-[76%]">
           <div className="text-soft-orange text-[1.9rem] font-bold">New</div>
 
           <div className="mt-6.5 pb-6 border border-b border-b-grayish-blue">
@@ -66,23 +67,23 @@ export default function Contents() {
       </div>
 
       {/* Items */}
-      <div className="mt-13 flex flex-col gap-7">
+      <div className="mt-13 flex flex-col md:flex-row gap-7 md:gap-5 md:justify-between">
         <div className="flex gap-5">
-          <span className="w-[55%]">
+          <span className="w-[55%] md:w-[40%]">
             <img src={retroPcs} alt="" />
           </span>
 
-          <span className="-mt-2.5 ">
+          <span className="-mt-2.5 md:w-[80%]">
             <p className="num-style">01</p>
             <p className="items-text1">Reviving Retro PCs</p>
-            <p className="items-text2">
+            <p className="items-text2 md:w-[90%]">
               What happens when old PCs are given modern upgrades?
             </p>
           </span>
         </div>
 
         <div className="flex gap-5">
-          <span className="w-[45%]">
+          <span className="w-[45%] md:w-[50%]">
             <img src={topLaptops} alt="" />
           </span>
 
@@ -96,7 +97,7 @@ export default function Contents() {
         </div>
 
         <div className="flex gap-5">
-          <span className="w-[50%]">
+          <span className="w-[50%] md:[45%]">
             <img src={gamingGrowth} alt="" />
           </span>
 
