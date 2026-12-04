@@ -3,7 +3,7 @@ import Header from "./Header";
 
 export default function Homepage() {
   return (
-    <div className="py-7 px-4 font-Inter bg-off-white">
+    <div className="pt-7 pb-13 px-4 font-Inter bg-off-white  md:px-10 md:pt-10">
       <div>
         <Header />
       </div>

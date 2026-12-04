@@ -36,3 +36,14 @@
   --color-dark-grayish-blue: hsl(236, 13%, 42%);
   --color-very-dark-blue: hsl(240, 100%, 5%);
 }
+
+.num-style {
+  @apply text-[2rem] text-soft-red font-bold;
+}
+
+.items-text1 {
+  @apply text-[1.15rem] font-bold text-very-dark-blue;
+}
+.items-text2 {
+  @apply text-[15px] text-dark-grayish-blue mt-2;
+}
