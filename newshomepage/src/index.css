@@ -42,8 +42,16 @@
 }
 
 .items-text1 {
-  @apply text-[1.15rem] font-bold text-very-dark-blue;
+  @apply text-[1.15rem] font-bold text-very-dark-blue md:hover:text-soft-red md:cursor-pointer;
 }
 .items-text2 {
   @apply text-[15px] text-dark-grayish-blue mt-2;
+}
+
+.new-texts1 {
+  @apply text-white text-[1.3rem] font-bold md:hover:text-soft-orange md:cursor-pointer;
+}
+
+.nav-texts {
+  @apply text-dark-grayish-blue font-semibold text-[15px] hover:text-soft-red cursor-pointer;
 }

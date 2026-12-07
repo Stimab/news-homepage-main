@@ -25,7 +25,7 @@ export default function Contents() {
                 the power of the platforms back into the hands of the people.
                 But is it really fulfilling its promise?
               </p>
-              <button className="mt-5 bg-soft-red text-very-dark-blue font-bold py-2.5 px-6.5 tracking-[0.25rem] text-[15px]">
+              <button className="mt-5 bg-soft-red text-very-dark-blue md:hover:bg-very-dark-blue md:hover:text-white md:cursor-pointer font-bold py-2.5 px-6.5 tracking-[0.25rem] text-[15px]">
                 READ MORE
               </button>
             </span>
@@ -36,18 +36,14 @@ export default function Contents() {
           <div className="text-soft-orange text-[1.9rem] font-bold">New</div>
 
           <div className="mt-6.5 pb-6 border border-b border-b-grayish-blue">
-            <p className="text-white text-[1.3rem] font-bold">
-              Hydrogen VS Electric Cars
-            </p>
+            <p className="new-texts1">Hydrogen VS Electric Cars</p>
             <p className="text-grayish-blue text-[15px] mt-2.5">
               Will hydrogen-fueled cars ever catch up to EVs?
             </p>
           </div>
 
           <div className="mt-5 pb-6 border border-b border-b-grayish-blue">
-            <p className="text-white text-[1.3rem] font-bold">
-              The Downsides of AI Artistry
-            </p>
+            <p className="new-texts1">The Downsides of AI Artistry</p>
             <p className="text-grayish-blue text-[15px] mt-2.5">
               What are the possible adverse effects of <br></br> on-demand AI
               image generation?
@@ -55,9 +51,7 @@ export default function Contents() {
           </div>
 
           <div className="mt-5 pb-3">
-            <p className="text-white text-[1.3rem] font-bold">
-              Is VC Funding Drying Up?
-            </p>
+            <p className="new-texts1">Is VC Funding Drying Up?</p>
             <p className="text-grayish-blue text-[15px] mt-2.5">
               Private funding by VC firms is down 50% YOY. We take a look at
               what that means.
