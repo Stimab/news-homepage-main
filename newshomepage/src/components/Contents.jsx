@@ -6,7 +6,7 @@ import gamingGrowth from "../assets/images/image-gaming-growth.jpg";
 export default function Contents() {
   return (
     <div>
-      <div className="flex gap-6">
+      <div className="md:flex md:gap-6">
         <div>
           <span>
             <WebImage />
@@ -14,7 +14,7 @@ export default function Contents() {
 
           <div className="mt-6 md:mt-8 md:flex md:gap-14  ">
             <span>
-              <p className="text-very-dark-blue text-[2.48rem] md:text-[3.3rem] font-stretch-50% font-extrabold font-Inter leading-9 md:leading-12">
+              <p className="text-very-dark-blue text-[2.48rem] md:text-[3.3rem] font-stretch-50% font-extrabold font-Inter leading-10 md:leading-12">
                 The Bright Future of Web 3.0?
               </p>
             </span>
